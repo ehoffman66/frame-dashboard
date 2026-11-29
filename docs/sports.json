@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T13:12:54.744Z",
+  "updated": "2026-11-29T04:13:06.159Z",
   "clt": {
     "asof": "MLS standings",
     "rec": "15-10-9",
@@ -22,11 +22,11 @@
     },
     "games": [
       {
-        "at": "2026-11-28T12:30",
-        "opp": "Chicago",
+        "at": "2026-12-06",
+        "opp": "Cincinnati",
         "home": true,
-        "gf": 64,
-        "ga": 54,
+        "gf": 67,
+        "ga": 75,
         "gp": 34
       }
     ],
