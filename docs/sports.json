@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T04:13:12.146Z",
+  "updated": "2026-12-05T13:12:49.824Z",
   "clt": {
     "asof": "MLS standings",
     "rec": "15-10-9",
@@ -54,20 +54,13 @@
     ]
   },
   "chk": {
-    "asof": "AHL stats through Nov 29",
-    "rec": "12-10-1",
-    "pts": 25,
+    "asof": "AHL stats through Dec 5",
+    "rec": "13-10-1",
+    "pts": 27,
     "place": "4th in the Atlantic",
-    "last": "Lost 5-2 vs Hershey, Nov 28",
+    "last": "Won 2-0 vs Colorado, Dec 4",
     "leaders": "Jack Devine 12 goals, 6 assists · Gracyn Sawchyn 4 goals, 11 assists",
     "games": [
-      {
-        "at": "2026-12-04",
-        "opp": "Colorado",
-        "home": true,
-        "pick": null,
-        "why": ""
-      },
       {
         "at": "2026-12-05",
         "opp": "Colorado",
@@ -95,36 +88,43 @@
         "home": false,
         "pick": null,
         "why": ""
+      },
+      {
+        "at": "2026-12-13",
+        "opp": "Hershey",
+        "home": false,
+        "pick": null,
+        "why": ""
       }
     ],
     "table": [
       [
-        "Providence",
+        "Hershey",
         ".636"
       ],
       [
-        "Hershey",
-        ".619"
+        "Providence",
+        ".609"
       ],
       [
         "Hartford",
-        ".543"
+        ".563"
       ],
       [
         "Charlotte",
-        ".543"
+        ".563"
       ],
       [
         "Wilkes-Barre/Scranton",
-        ".500"
+        ".521"
       ],
       [
         "Springfield",
-        ".474"
+        ".476"
       ],
       [
         "Lehigh Valley",
-        ".325"
+        ".318"
       ]
     ]
   }
