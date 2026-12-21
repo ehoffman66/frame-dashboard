@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:12:46.116Z",
+  "updated": "2026-12-21T13:12:41.225Z",
   "clt": {
     "asof": "MLS standings",
     "rec": "15-10-9",
@@ -54,20 +54,13 @@
     ]
   },
   "chk": {
-    "asof": "AHL stats through Dec 20",
-    "rec": "16-14-1",
+    "asof": "AHL stats through Dec 21",
+    "rec": "16-15-1",
     "pts": 33,
-    "place": "5th in the Atlantic",
-    "last": "Won 4-1 vs Springfield, Dec 19",
+    "place": "6th in the Atlantic",
+    "last": "Lost 4-0 vs Springfield, Dec 20",
     "leaders": "Jack Devine 13 goals, 10 assists · Sam Lafferty 6 goals, 11 assists",
     "games": [
-      {
-        "at": "2026-12-20",
-        "opp": "Springfield",
-        "home": true,
-        "pick": null,
-        "why": ""
-      },
       {
         "at": "2026-12-28",
         "opp": "Cleveland",
@@ -95,6 +88,13 @@
         "home": false,
         "pick": null,
         "why": ""
+      },
+      {
+        "at": "2027-01-08",
+        "opp": "Lehigh Valley",
+        "home": true,
+        "pick": null,
+        "why": ""
       }
     ],
     "table": [
@@ -104,7 +104,7 @@
       ],
       [
         "Providence",
-        ".586"
+        ".567"
       ],
       [
         "Wilkes-Barre/Scranton",
@@ -112,15 +112,15 @@
       ],
       [
         "Hartford",
-        ".550"
-      ],
-      [
-        "Charlotte",
-        ".532"
+        ".565"
       ],
       [
         "Springfield",
-        ".519"
+        ".536"
+      ],
+      [
+        "Charlotte",
+        ".516"
       ],
       [
         "Lehigh Valley",
